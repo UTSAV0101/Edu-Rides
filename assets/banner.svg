@@ -1,0 +1,34 @@
+﻿<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1A3A"/>
+      <stop offset="0.5" stop-color="#1A2D5A"/>
+      <stop offset="1" stop-color="#FF8C1A"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <circle cx="1040" cy="90" r="110" fill="#FFA94D" fill-opacity="0.22"/>
+  <circle cx="1120" cy="280" r="180" fill="#138808" fill-opacity="0.18"/>
+  <g opacity="0.9">
+    <rect x="90" y="108" width="300" height="190" rx="24" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.2"/>
+    <path d="M140 190C140 170.118 156.118 154 176 154H268C287.882 154 304 170.118 304 190V222C304 241.882 287.882 258 268 258H176C156.118 258 140 241.882 140 222V190Z" fill="#F8FAFC" fill-opacity="0.08"/>
+    <path d="M156 203H290" stroke="#FF8C1A" stroke-width="12" stroke-linecap="round"/>
+    <path d="M156 228H252" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="135" cy="138" r="8" fill="#FF8C1A"/>
+    <circle cx="170" cy="138" r="8" fill="#138808"/>
+    <circle cx="205" cy="138" r="8" fill="#FFFFFF" fill-opacity="0.7"/>
+  </g>
+  <g>
+    <text x="470" y="172" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="74" font-weight="800">Edu Rides</text>
+    <text x="470" y="228" fill="#F8FAFC" fill-opacity="0.82" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="500">Student transportation platform for India</text>
+    <text x="470" y="276" fill="#FFD8A8" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">Routes • Trains • Buses • Bookings • Verification</text>
+  </g>
+  <g opacity="0.9">
+    <rect x="470" y="300" width="170" height="52" rx="26" fill="#FF8C1A"/>
+    <text x="514" y="334" fill="#0A1A3A" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="700">Explore</text>
+  </g>
+</svg>
