@@ -15,12 +15,10 @@
   <circle cx="1120" cy="280" r="180" fill="#138808" fill-opacity="0.18"/>
   <g opacity="0.9">
     <rect x="90" y="108" width="300" height="190" rx="24" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.2"/>
-    <path d="M140 190C140 170.118 156.118 154 176 154H268C287.882 154 304 170.118 304 190V222C304 241.882 287.882 258 268 258H176C156.118 258 140 241.882 140 222V190Z" fill="#F8FAFC" fill-opacity="0.08"/>
-    <path d="M156 203H290" stroke="#FF8C1A" stroke-width="12" stroke-linecap="round"/>
-    <path d="M156 228H252" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="12" stroke-linecap="round"/>
-    <circle cx="135" cy="138" r="8" fill="#FF8C1A"/>
-    <circle cx="170" cy="138" r="8" fill="#138808"/>
-    <circle cx="205" cy="138" r="8" fill="#FFFFFF" fill-opacity="0.7"/>
+    <rect x="120" y="142" width="202" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.08"/>
+    <rect x="120" y="182" width="238" height="14" rx="7" fill="#FF8C1A" fill-opacity="0.8"/>
+    <rect x="120" y="212" width="184" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.7"/>
+    <rect x="120" y="242" width="158" height="14" rx="7" fill="#138808" fill-opacity="0.7"/>
   </g>
   <g>
     <text x="470" y="172" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="74" font-weight="800">Edu Rides</text>
