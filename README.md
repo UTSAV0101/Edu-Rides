@@ -31,7 +31,7 @@ Edu Rides is a polished, responsive travel portal that helps students and parent
 ## Project structure
 - index.html — portfolio-style project landing page
 - demo/ — original Edu Rides website experience
-- ssets/banner.svg — project banner image
+- assets/banner.svg — project banner image
 
 ## Status
 Public and ready for visitors to explore.
