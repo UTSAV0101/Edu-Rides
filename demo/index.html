@@ -1392,13 +1392,13 @@
                     <p style="font-weight:600; margin-bottom:12px;">Select your bus type:</p>
                     <div class="grid-2" style="max-width:560px;">
                         <div class="gender-card girls" id="busGenderGirls" data-gender="girls">
-                            <div class="icon">👩‍🎓</div>
+                            <div class="icon">Girls</div>
                             <h4>Girls' Bus</h4>
                             <p>Safe travel for girl students with female staff</p>
                             <span class="tag"><i class="fas fa-female"></i> Girls Only</span>
                         </div>
                         <div class="gender-card boys" id="busGenderBoys" data-gender="boys">
-                            <div class="icon">👨‍🎓</div>
+                            <div class="icon">Boys</div>
                             <h4>Boys' Bus</h4>
                             <p>Comfortable travel for boy students</p>
                             <span class="tag"><i class="fas fa-male"></i> Boys Only</span>
@@ -1975,7 +1975,7 @@
                 dom.fileName.textContent = file.name;
                 dom.fileInfo.style.display = 'block';
                 dom.verifyBtn.disabled = false;
-                dom.verifyBtn.textContent = '✅ Verify Now';
+                dom.verifyBtn.textContent = 'Verify Now';
             }
         });
 
@@ -1984,14 +1984,14 @@
             dom.fileInput.value = '';
             dom.fileInfo.style.display = 'none';
             dom.verifyBtn.disabled = true;
-            dom.verifyBtn.textContent = '📤 Verify Now';
+            dom.verifyBtn.textContent = 'Verify Now';
         });
 
         dom.verifyBtn.addEventListener('click', () => {
             if (!uploadedFile) return;
             // Simulate verification
             dom.verifyBtn.disabled = true;
-            dom.verifyBtn.textContent = '⏳ Verifying...';
+            dom.verifyBtn.textContent = 'Verifying...';
             setTimeout(() => {
                 state.verified = true;
                 state.studentName = 'Ananya Sharma'; // demo name
@@ -2000,8 +2000,8 @@
                 dom.verifyStatus.className = 'status verified';
                 dom.verifyStatus.innerHTML =
                     `<i class="fas fa-check-circle"></i>
-                         <span><strong>Verified ✅</strong> — Welcome, ${state.studentName}! You can now book tickets.</span>`;
-                dom.verifyBtn.textContent = '✅ Verified';
+                         <span><strong>Verified</strong> — Welcome, ${state.studentName}! You can now book tickets.</span>`;
+                dom.verifyBtn.textContent = 'Verified';
                 dom.verifyBtn.disabled = true;
                 showToast('Verification successful! You can now book tickets.', 'success');
                 // Update avatar
@@ -2111,7 +2111,7 @@
             state.bookings.push(booking);
             saveState();
             renderBookings();
-            showToast(`✅ Train booked: ${train.from} → ${train.to}`, 'success');
+            showToast(`Train booked: ${train.from} → ${train.to}`, 'success');
             showModal('Booking Confirmed!', `
                      <p style="font-size:16px; font-weight:600;">${train.from} → ${train.to}</p>
                      <p><strong>Class:</strong> ${train.class}</p>
@@ -2190,7 +2190,7 @@
                 return;
             }
 
-            const genderLabel = state.selectedGender === 'girls' ? '👩 Girls' : '👨 Boys';
+            const genderLabel = state.selectedGender === 'girls' ? 'Girls' : 'Boys';
 
             container.innerHTML = results.map(b => `
                      <div class="route-card" style="margin-bottom:12px;">
@@ -2243,7 +2243,7 @@
             state.bookings.push(booking);
             saveState();
             renderBookings();
-            showToast(`✅ ${genderLabel} booked: ${bus.from} → ${bus.to}`, 'success');
+            showToast(`${genderLabel} booked: ${bus.from} → ${bus.to}`, 'success');
             showModal('Bus Booking Confirmed!', `
                      <p style="font-size:16px; font-weight:600;">${bus.from} → ${bus.to}</p>
                      <p><strong>Bus Type:</strong> ${bus.busType} • ${genderLabel}</p>
@@ -2276,7 +2276,7 @@
             container.innerHTML = sorted.map(b => {
                 const genderBadge = b.gender === 'girls' ? 'badge-pink' : b.gender === 'boys' ? 'badge-blue' :
                     'badge-info';
-                const genderLabel = b.gender === 'girls' ? '👩 Girls' : b.gender === 'boys' ? '👨 Boys' : '🚻 Mixed';
+                const genderLabel = b.gender === 'girls' ? 'Girls' : b.gender === 'boys' ? 'Boys' : 'Mixed';
                 return `
                          <div class="booking-card" style="margin-bottom:12px;">
                              <div class="info">
@@ -2367,8 +2367,8 @@
                 dom.verifyStatus.className = 'status verified';
                 dom.verifyStatus.innerHTML =
                     `<i class="fas fa-check-circle"></i>
-                         <span><strong>Verified ✅</strong> — Welcome, ${state.studentName}! You can now book tickets.</span>`;
-                dom.verifyBtn.textContent = '✅ Verified';
+                         <span><strong>Verified</strong> — Welcome, ${state.studentName}! You can now book tickets.</span>`;
+                dom.verifyBtn.textContent = 'Verified';
                 dom.verifyBtn.disabled = true;
                 dom.avatarInitials.textContent = state.studentName.split(' ').map(n => n[0]).join('').toUpperCase();
                 dom.fileInfo.style.display = 'none';
@@ -2379,7 +2379,7 @@
                 dom.verifyStatus.innerHTML =
                     `<i class="fas fa-clock"></i>
                          <span><strong>Not Verified</strong> — Please upload your admit card to book tickets</span>`;
-                dom.verifyBtn.textContent = '📤 Verify Now';
+                dom.verifyBtn.textContent = 'Verify Now';
                 dom.verifyBtn.disabled = true;
                 dom.avatarInitials.textContent = 'S';
             }
